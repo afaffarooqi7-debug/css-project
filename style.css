@@ -1,0 +1,30 @@
+.main{
+background-color: black;
+height: 30vh;
+width: 50%;
+display: flex;
+justify-content: right;
+align-items: center;
+justify-content: left;
+align-items: center;
+justify-content: center;
+align-items: end;
+justify-content: center;
+align-items: center;
+
+}
+ .child1{
+    background-color: cadetblue;
+    height: 20vh;
+    width: 20%;
+}
+.child2{
+    background-color: rgb(93, 136, 138);
+    height: 20vh;
+    width: 20%;
+}
+.child3{
+    background-color: rgb(93, 129, 183);
+    height: 20vh;
+    width: 20%;
+}
